@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.33214.272
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SuvorovDV_01_03", "SuvorovDV_01_03.csproj", "{34A3DAB3-96B2-44E3-8C0C-76FFA846E641}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OperatorTest", "..\OperatorTest\OperatorTest.csproj", "{6AAD0A86-B8F5-4AF1-991E-8E353DF5DCC9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{34A3DAB3-96B2-44E3-8C0C-76FFA846E641}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34A3DAB3-96B2-44E3-8C0C-76FFA846E641}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34A3DAB3-96B2-44E3-8C0C-76FFA846E641}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34A3DAB3-96B2-44E3-8C0C-76FFA846E641}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AAD0A86-B8F5-4AF1-991E-8E353DF5DCC9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AAD0A86-B8F5-4AF1-991E-8E353DF5DCC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AAD0A86-B8F5-4AF1-991E-8E353DF5DCC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AAD0A86-B8F5-4AF1-991E-8E353DF5DCC9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FDBF123B-6971-4ABF-8592-BA2D762B5BD5}
+	EndGlobalSection
+EndGlobal
